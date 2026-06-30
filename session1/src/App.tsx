@@ -1,3 +1,4 @@
+// App.tsx
 import { useReducer } from "react";
 
 type CartItem = {
